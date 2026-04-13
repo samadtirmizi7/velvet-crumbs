@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Velvet Crumbs</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap -->
+  <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-light fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">Velvet Crumbs</a>
+    <button class="navbar-toggler" data-toggle="collapse" data-target="#nav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="nav">
+      <ul class="navbar-nav ml-auto">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="products.html" class="nav-link">Products</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+        <li><a href="cart.html" class="nav-link">Cart</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-lg-8">
+        <h1>Indulge in Opulent Flavors</h1>
+        <p class="lead">Handcrafted luxury pastries and cakes by master artisans. Experience the pinnacle of indulgence.</p>
+        <div class="text-center mt-4">
+          <a href="products.html" class="btn btn-custom btn-lg px-5 py-3 mx-2 luxury-btn">Discover Menu</a>
+          <a href="products.html#cakes" class="btn btn-outline-light btn-lg px-5 py-3 mx-2">Our Cakes</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Products -->
+<div class="container py-5">
+  <h2 class="text-center mb-5">Our Special Items</h2>
+
+  <div class="row">
+    <div class="col-md-4 col-lg-3 mb-4">
+      <div class="card">
+        <img src="images/cake 1.jpeg" class="card-img-top">
+        <div class="card-body text-center">
+          <h6>Chocolate Cake</h6>
+          <p class="luxury-desc">Rich, velvety layers of premium chocolate</p>
+          <button class="btn btn-custom" onclick="addToCart('Chocolate Cake', 1200)">Rs. 1200</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 col-lg-3 mb-4">
+      <div class="card">
+        <img src="images/crossiant 1.jpeg" class="card-img-top">
+        <div class="card-body text-center">
+          <h6>Croissant</h6>
+          <p class="luxury-desc">Flaky French pastry perfection</p>
+          <button class="btn btn-custom" onclick="addToCart('Croissant', 300)">Rs. 300</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 col-lg-3 mb-4">
+      <div class="card">
+        <img src="images/cupcake 1.jpeg" class="card-img-top">
+        <div class="card-body text-center">
+          <h6>Cupcakes</h6>
+          <p class="luxury-desc">Mini masterpieces of sweetness</p>
+          <button class="btn btn-custom" onclick="addToCart('Cupcake', 200)">Rs. 200</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="col-md-4 col-lg-3 mb-4">
+      <div class="card">
+        <img src="images/macarons 1.jpeg" class="card-img-top">
+        <div class="card-body text-center">
+          <h6>Macarons</h6>
+          <p class="luxury-desc">Delicate French confections</p>
+          <button class="btn btn-custom" onclick="addToCart('Macarons', 250)">Rs. 250</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Why Choose Us -->
+<div class="container py-5 my-5 luxury-why">
+  <div class="row">
+    <div class="col-12 text-center mb-5">
+      <h2 class="mb-4">Why Choose Velvet Crumbs?</h2>
+      <p class="lead">Every creation is a masterpiece of flavor and elegance</p>
+    </div>
+  </div>
+  <div class="row">
+    <div class="col-md-4 text-center mb-5">
+      <div class="icon-circle mx-auto mb-4">
+        <i class="fas fa-seedling fa-3x gold-icon"></i>
+      </div>
+      <h5>Premium Ingredients</h5>
+      <p>Sourced from the finest artisans around the world</p>
+    </div>
+    <div class="col-md-4 text-center mb-5">
+      <div class="icon-circle mx-auto mb-4">
+        <i class="fas fa-user-tie fa-3x gold-icon"></i>
+      </div>
+      <h5>Master Craftsmen</h5>
+      <p>Trained pastry chefs with decades of experience</p>
+    </div>
+    <div class="col-md-4 text-center mb-5">
+      <div class="icon-circle mx-auto mb-4">
+        <i class="fas fa-shipping-fast fa-3x gold-icon"></i>
+      </div>
+      <h5>Express Delivery</h5>
+      <p>Fresh to your door within hours</p>
+    </div>
+  </div>
+</div>
+
+<!-- Testimonials -->
+<div class="container py-5">
+  <div id="testimonialCarousel" class="carousel slide" data-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active text-center">
+        <div class="row justify-content-center">
+          <div class="col-md-8">
+            <blockquote class="luxury-quote">
+              "The most exquisite cakes I've ever tasted. Pure luxury!"
+              <footer class="mt-4">- Sarah L., CEO</footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-item text-center">
+        <div class="row justify-content-center">
+          <div class="col-md-8">
+            <blockquote class="luxury-quote">
+              "Flawless presentation and divine flavors. Highly recommend!"
+              <footer class="mt-4">- James R., Architect</footer>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </div>
+    <a class="carousel-control-prev" href="#testimonialCarousel" role="button" data-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </a>
+    <a class="carousel-control-next" href="#testimonialCarousel" role="button" data-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </a>
+  </div>
+</div>
+
+<!-- Newsletter -->
+<div class="newsletter luxury-newsletter py-5">
+  <div class="container text-center">
+    <h3>Join Our Luxury Circle</h3>
+    <p>Be the first to know about exclusive releases and offers</p>
+    <div class="row justify-content-center">
+      <div class="col-md-6">
+        <div class="input-group">
+          <input type="email" class="form-control luxury-input" placeholder="Your luxury email address">
+          <div class="input-group-append">
+            <button class="btn btn-custom luxury-btn">Subscribe</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Footer -->
+<footer class="footer-luxury py-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-6">
+        <h5>Velvet Crumbs</h5>
+        <p>Luxury redefined in every bite. Experience excellence.</p>
+      </div>
+      <div class="col-md-6 text-md-right">
+        <h6>Quick Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="products.html" class="footer-link">Products</a></li>
+          <li><a href="contact.html" class="footer-link">Contact</a></li>
+          <li><a href="cart.html" class="footer-link">Cart</a></li>
+        </ul>
+      </div>
+    </div>
+    <hr>
+    <div class="text-center">
+      <p>&copy; 2024 Velvet Crumbs. All rights reserved. | Luxury Patisserie</p>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+// Smooth scroll for anchor links
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+  anchor.addEventListener('click', function (e) {
+    e.preventDefault();
+    document.querySelector(this.getAttribute('href')).scrollIntoView({
+      behavior: 'smooth'
+    });
+  });
+});
+</script>
+
+</body>
+</html>
